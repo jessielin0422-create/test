@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>海賊王 - ONE PIECE | 冒險開始！</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap');
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Noto Sans TC', sans-serif;
+            background: linear-gradient(180deg, #0a1f3d 0%, #1a3a6b 100%);
+            color: #fff;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: url('https://picsum.photos/id/1015/1920/600') center/cover no-repeat;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+        }
+        
+        .header-content {
+            position: relative;
+            text-align: center;
+            z-index: 2;
+        }
+        
+        h1 {
+            font-size: 4.5rem;
+            margin: 0;
+            text-shadow: 0 0 20px #ffcc00;
+            letter-spacing: 8px;
+        }
+        
+        .subtitle {
+            font-size: 1.8rem;
+            color: #ffcc00;
+            margin-top: 10px;
+        }
+        
+        nav {
+            background: #112233;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+        
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+        
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 700;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #ffcc00;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        section {
+            margin-bottom: 80px;
+        }
+        
+        h2 {
+            font-size: 2.8rem;
+            color: #ffcc00;
+            border-bottom: 3px solid #ffcc00;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .story-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        
+        .card-content {
+            padding: 20px;
+        }
+        
+        .character {
+            text-align: center;
+        }
+        
+        .character img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid #ffcc00;
+            margin-bottom: 15px;
+        }
+        
+        footer {
+            background: #0a1f3d;
+            text-align: center;
+            padding: 30px;
+            font-size: 0.9rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #ffcc00;
+            color: #000;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            background: #fff;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="overlay"></div>
+        <div class="header-content">
+            <h1>ONE PIECE</h1>
+            <p class="subtitle">海賊王 — 成為海賊王的男人！</p>
+            <a href="#background" class="btn">開始冒險</a>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#background">故事背景</a></li>
+            <li><a href="#current">最新劇情</a></li>
+            <li><a href="#crew">草帽一伙</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- 故事背景 -->
+        <section id="background">
+            <h2>故事背景</h2>
+            <div class="story-grid">
+                <div class="card">
+                    <img src="https://picsum.photos/id/1015/600/400" alt="海賊王世界">
+                    <div class="card-content">
+                        <h3>大海賊時代</h3>
+                        <p>22年前，海賊王哥爾·D·羅傑在羅格鎮被處刑前說出：「想要我的財寶嗎？想要的話就去拿吧！我把一切都放在那裡了！」</p>
+                        <p>這句話點燃了全世界人們對「ONE PIECE」的渴望，開啟了「大海賊時代」。</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <img src="https://picsum.photos/id/201/600/400" alt="路飛">
+                    <div class="card-content">
+                        <h3>蒙奇·D·路飛</h3>
+                        <p>東海出身的少年，吃下「橡膠果實」後身體變成橡膠，擁有伸縮自如的超能力。</p>
+                        <p>他戴著紅髮香克斯給他的草帽，立志要成為海賊王，展開橫跨偉大航道的冒險！</p>
+                    </div>
+                </div>
+            </div>
+            
+            <p style="margin-top: 40px; font-size: 1.1rem;">
+                在這個由海洋組成、充滿海賊、革命軍、世界政府、海軍的世界中，<br>
+                路飛與他的夥伴們不斷挑戰強敵，追尋自由與夢想。
+            </p>
+        </section>
+
+        <!-- 最新劇情 -->
+        <section id="current">
+            <h2>現在的故事（2026年最新）</h2>
+            <div style="background: rgba(255,255,255,0.1); padding: 30px; border-radius: 15px;">
+                <h3 style="color: #ffcc00;">最終章 · 艾爾巴夫篇（Elbaph Arc）</h3>
+                <p>草帽一伙在逃離未來島「艾格海德」後，與巨人海賊團一同抵達巨人國度「艾爾巴夫」！</p>
+                <p>這裡是路飛兒時憧憬的巨人島嶼，也是連接「空白的100年」與世界真相的重要篇章。新的相遇、久違的重逢，以及世界政府「神之騎士團」的陰謀接連展開，一場前所未有的冒險即將開始！</p>
+                
+                <p style="margin-top: 20px; color: #aaccff;">
+                    目前漫畫與動畫正同步進行這一被譽為「史上最強篇章」的艾爾巴夫篇，故事已進入最終階段！
+                </p>
+            </div>
+        </section>
+
+        <!-- 草帽一伙 -->
+        <section id="crew">
+            <h2>草帽海賊團成員</h2>
+            <div class="story-grid">
+                <div class="card character">
+                    <img src="https://picsum.photos/id/64/300/300" alt="路飛">
+                    <h3>蒙奇·D·路飛</h3>
+                    <p>船長 · 夢想：成為海賊王</p>
+                </div>
+                <div class="card character">
+                    <img src="https://picsum.photos/id/201/300/300" alt="索隆">
+                    <h3>羅羅亞·索隆</h3>
+                    <p>劍士 · 夢想：世界最強劍豪</p>
+                </div>
+                <div class="card character">
+                    <img src="https://picsum.photos/id/1005/300/300" alt="娜美">
+                    <h3>娜美</h3>
+                    <p>航海士 · 夢想：繪製世界地圖</p>
+                </div>
+                <div class="card character">
+                    <img src="https://picsum.photos/id/669/300/300" alt="香吉士">
+                    <h3>香吉士</h3>
+                    <p>廚師 · 夢想：找到All Blue</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 海賊王粉絲網頁 | 本網站僅供學習參考使用</p>
+        <p>「我是要成為海賊王的男人！」 — 蒙奇·D·路飛</p>
+    </footer>
+</body>
+</html>
